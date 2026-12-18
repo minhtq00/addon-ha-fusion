@@ -1,7 +1,7 @@
 # required configuration options
-name: Fusion
-version: 2026.8.2
-slug: ha_fusion
+name: Fusion (MTQ)
+version: 2026.12.18
+slug: ha_fusion_custom
 description: A modern, easy-to-use and performant custom Home Assistant dashboard
 arch:
   - aarch64
