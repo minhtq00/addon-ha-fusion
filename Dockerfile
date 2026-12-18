@@ -10,7 +10,7 @@ WORKDIR /app
 ARG BUILD_VERSION
 
 ENV GIT_HOST="github.com"
-ENV REPO_OWNER="sitvadm"
+ENV REPO_OWNER="minhtq00"
 ENV REPO_NAME="ha-fusion"
 
 ### remote
