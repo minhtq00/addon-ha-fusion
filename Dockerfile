@@ -1,5 +1,5 @@
 # ha base image
-ARG BUILD_FROM
+ARG BUILD_FROM="ghcr.io/home-assistant/aarch64-base:latest"
 
 # Build the architecture-independent web bundle natively. Building it in the
 # target architecture under QEMU can stall or crash as the bundle grows.
