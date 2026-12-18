@@ -32,6 +32,3 @@ hassio_api: true
 # port to expose, null defaults to disabled
 ports:
   8099/tcp: null
-
-# docker hub
-image: knowald/addon-ha-fusion-{arch}
