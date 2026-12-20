@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  packages: write
 
 jobs:
   publish:
@@ -38,13 +39,13 @@ jobs:
         uses: home-assistant/builder/actions/build-image@4de35182ce1e329181bffcbcc84d33db5e2c7e10 # 2026.06.0
         with:
           arch: ${{ matrix.arch }}
-          image: knowald/addon-ha-fusion-${{ matrix.arch }}
+          image: ${{ github.repository_owner }}/addon-ha-fusion-${{ matrix.arch }}
           version: ${{ steps.version.outputs.version }}
           build-args: |
             BUILD_FROM=${{ matrix.base }}
-          container-registry: docker.io
-          container-registry-username: knowald
-          container-registry-password: ${{ secrets.DOCKERHUB_TOKEN }}
+          container-registry: ghcr.io
+          container-registry-username: ${{ github.actor }}
+          container-registry-password: ${{ secrets.GITHUB_TOKEN }}
           image-tags: |
             ${{ steps.version.outputs.version }}
             latest
