@@ -1,6 +1,3 @@
-# ha base image
-ARG BUILD_FROM="ghcr.io/home-assistant/aarch64-base:latest"
-
 # Build the architecture-independent web bundle natively. Building it in the
 # target architecture under QEMU can stall or crash as the bundle grows.
 FROM --platform=$BUILDPLATFORM node:22 AS builder
@@ -23,9 +20,8 @@ RUN git clone --depth 1 --branch main "https://${GIT_HOST}/${REPO_OWNER}/${REPO_
   npm prune --omit=dev --legacy-peer-deps && \
   rm -rf ./data/*
 
-# second stage
-ARG BUILD_FROM="ghcr.io/home-assistant/aarch64-base:latest"
-FROM $BUILD_FROM
+# Runtime image: Home Assistant publishes this base as a multi-architecture image.
+FROM ghcr.io/home-assistant/base:latest
 WORKDIR /rootfs
 
 # copy files to /rootfs
