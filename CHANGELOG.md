@@ -10,9 +10,13 @@
    Settings -> Devices & services -> Helpers -> Create helper -> Text
    
 	Name: go2rtc URL
+
 	Icon: mdi:video-wireless
+
 	Maximum length: 255
+
 	[Create]
+
 	=> After creating, input value: https://your-go2rtc-host:1985
 
 3. In the HA-Fusion camera item's settings, choose Camera source = go2rtc
