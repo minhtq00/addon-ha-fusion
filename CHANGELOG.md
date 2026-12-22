@@ -17,8 +17,3 @@
 2. In the HA-Fusion camera item's settings, choose Camera source = go2rtc
    and enter the stream name exactly as configured in go2rtc (for example: driveway).
 ------------
-URL behavior
-------------
-The player reads input_text.go2rtc_url dynamically. If the helper is missing or empty, the go2rtc camera displays a
-setup message. Each camera stores only its stream_name, not a server URL.
-Changing the helper updates the server URL centrally for all go2rtc cameras.
