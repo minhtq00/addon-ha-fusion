@@ -1,6 +1,6 @@
 # required configuration options
-name: Fusion (MinhTQ)
-version: 2026.12.21.3
+name: Fusion
+version: 2026.12.21
 slug: ha_fusion
 description: A modern, easy-to-use and performant custom Home Assistant dashboard
 arch:
