@@ -21,9 +21,7 @@ Guide
 
    	=> After creating, input value: http://your-go2rtc-server-IP-address:1984
 
-3. In the HA-Fusion camera item's settings:
-    	choose Camera source = go2rtc
-   	enter the stream name exactly as configured in go2rtc (for example: MyGarageCam)
+3. In the HA-Fusion camera item's settings: choose Camera source = go2rtc, then enter the stream name exactly as configured in go2rtc (for example: MyGarageCam)
 
 ## 2026.12.20
 ### Added
