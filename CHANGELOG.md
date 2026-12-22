@@ -8,23 +8,28 @@
 ------------
 1. Create a Home Assistant Text helper:
    Settings -> Devices & services -> Helpers -> Create helper -> Text
-	Name: go2rtc URL
-	Icon: mdi:video-wireless
-	Maximum length: 255
-	[Create]
+
+   	Name: go2rtc URL
+
+   	Icon: mdi:video-wireless
+
+   	Maximum length: 255
+
+   	[Create]
    => After creating, input value for this helper: https://your-go2rtc-host:1985
 
-2. In the HA-Fusion camera item's settings, choose Camera source = go2rtc
+3. In the HA-Fusion camera item's settings, choose Camera source = go2rtc
    and enter the stream name exactly as configured in go2rtc (for example: driveway).
 
-3. Add the config below to go2rtc addon:
+4. Add the config below to go2rtc addon:
+
 webrtc:
   listen: ":8555"
   candidates:
     - your-go2rtc-host:8555
     - stun:8555
 
-4. Create Port Forwarding rule on your Internet router:
+6. Create Port Forwarding rule on your Internet router:
 External port	8555
 Internal IP	IP of your-go2rtc-host
 Internal port	8555
