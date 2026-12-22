@@ -25,9 +25,9 @@
 
 webrtc:
   listen: ":8555"
-  candidates:
-    - your-go2rtc-host:8555
-    - stun:8555
+    candidates:
+        - your-go2rtc-host:8555
+        - stun:8555
 
 6. Create Port Forwarding rule on your Internet router:
 External port	8555
