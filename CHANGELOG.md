@@ -22,16 +22,24 @@
    and enter the stream name exactly as configured in go2rtc (for example: driveway).
 
 4. Add the config below to go2rtc addon:
-
 webrtc:
+
   listen: ":8555"
+  
     candidates:
+    
         - your-go2rtc-host:8555
+        
         - stun:8555
 
 6. Create Port Forwarding rule on your Internet router:
+
 External port	8555
+
 Internal IP	IP of your-go2rtc-host
+
 Internal port	8555
+
 Protocol	TCP and UDP
+
 ------------
