@@ -1,9 +1,12 @@
 
-#!/usr/bin/with-contenv bashio
+#!/command/with-contenv bashio
 
-export HASS_PORT=$(bashio::core.port)
-export EXPOSED_PORT=$(bashio::app.port "8099/tcp")
+export EXPOSED_PORT="$(bashio::app.port 8099)"
+export HASS_PORT="$(bashio::app.ingress_port)"
 
 echo "Starting Fusion..."
+echo "EXPOSED_PORT: ${EXPOSED_PORT}"
+echo "HASS_PORT: ${HASS_PORT}"
+echo "ADDON: ${ADDON}"
 
-node server.js
+exec node server.js
