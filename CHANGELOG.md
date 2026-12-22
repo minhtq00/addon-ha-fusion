@@ -27,6 +27,6 @@ Guide
 
 3. In the HA-Fusion camera item's settings:
  
-choose Camera source = go2rtc
+   	choose Camera source = go2rtc
 
-enter the stream name exactly as configured in go2rtc (for example: MyGarageCam)
+   	enter the stream name exactly as configured in go2rtc (for example: MyGarageCam)
