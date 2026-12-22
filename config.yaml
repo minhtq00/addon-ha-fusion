@@ -1,6 +1,6 @@
 # required configuration options
 name: Fusion (MinhTQ)
-version: 2026.12.21
+version: 2026.12.21.1
 slug: ha_fusion_minhtq
 description: A modern, easy-to-use and performant custom Home Assistant dashboard
 arch:
@@ -31,4 +31,4 @@ hassio_api: true
 
 # port to expose, null defaults to disabled
 ports:
-  8099/tcp: null
+  8099/tcp: 18099
